@@ -1,0 +1,14 @@
+#14a) Perform data visualization using Seaborn for data distribution on 5ds_salaries.csv
+
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
+df = pd.read_csv("C:/Users/Chandana D/Downloads/5ds_salaries.csv")
+df.columns
+df.skew(numeric_only=True)
+df.kurt(numeric_only=True)
+sns.histplot(df["salary"])
+plt.show()
+sns.histplot(df["salary"],kde=True)
+plt.show()
+sns.distplot(df["salary"])
